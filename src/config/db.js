@@ -2,7 +2,7 @@ require("dotenv").config();
 const { Sequelize } = require("sequelize");
 
 const sequelize = new Sequelize(
-  process.env.DATABASE_URL || 'mysql://root:zuhoDlPCDFARqRZKRgUzaKfwhlKzECQs@mysql.railway.internal:3306/railway',
+  process.env.DATABASE_URL || 'mysql://root:AFGtufyCUrqeTUYJLktAewGFTeitdYLg@mysql.railway.internal:3306/railway',
   {
     dialect: 'mysql'
   }
@@ -20,3 +20,4 @@ const sequelize = new Sequelize(
 // );
 
 module.exports = sequelize;
+
